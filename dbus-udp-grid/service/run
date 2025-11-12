@@ -1,0 +1,4 @@
+#!/bin/sh
+echo "*** starting dbus-udp-grid ***"
+exec 2>&1
+exec python /data/etc/dbus-udp-grid/dbus-udp-grid.py
